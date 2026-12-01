@@ -3,7 +3,7 @@
 Work from before the weekly log started. Dates come from the project files.
 
 ## October
-- AtlasVerse (private): business idea document and requirements document (11 Oct), first globe prototypes.
+- AtlasVerse (private): business idea document and requirements document (11 Oct), first prototypes.
 
 ## November
 - AtlasVerse (private): prototype versions 6.2 to 7.1 (30 Oct to 14 Nov), then an A/B test build (26 Nov).
