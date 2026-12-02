@@ -17,7 +17,7 @@ In my own time I build and test:
 
 | Project | What it is | Stack | Status |
 |---|---|---|---|
-| **[QwenCoder Lab on Canonical Inference Snaps](https://github.com/Nichidosan/qwencoder-on-canonical-inference-snaps)** | Qwen3 Coder (30B MoE, Q4_K_M) running locally through Canonical's inference snap. Records disk, memory and tokens per second, and pass@k on payment-standard tasks (IBAN, ISO 11649, ISO 4217 and others) and HumanEval/0–19. First runs pending. | Ubuntu, inference snaps, llama.cpp, Python, pytest | Public |
+| **[QwenCoder Lab on Canonical Inference Snaps](https://github.com/Nichidosan/qwencoder-on-canonical-inference-snaps)** | Qwen3 Coder (30B MoE, Q4_K_M) running locally through Canonical's inference snap. Records disk, memory and tokens per second, and pass@k on payment-standard tasks (IBAN, ISO 11649, ISO 4217 and others) and HumanEval/0–19. First pass run on 2 Dec 2026: [results](https://github.com/Nichidosan/qwencoder-on-canonical-inference-snaps/blob/main/docs/results/2026-12-02-first-pass.md), with each failing task explained. | Ubuntu, inference snaps, llama.cpp, Python, pytest | Public |
 | **AtlasVerse** | Daily geography game with a new round each day, made for short sessions on web and mobile. | Next.js 16, React 19, Postgres (PGlite, Neon), Drizzle, Vitest, Capacitor | In development, private |
 | **Core Copilot** | Decision support system for core banking engineering teams: findings backed by sources, and an engineer approves each one. Designed to run on the bank's own servers with an open-weight model. | Python, Oracle Database, open-weight LLM on llama.cpp, retrieval-augmented generation | Design, private |
 
@@ -31,8 +31,7 @@ In my own time I build and test:
 - **Mirsis** (2019–2026): Senior Consultant, R&D Portfolio and Product Manager, Director of Technology and Innovation, then CTO (2023–2026), leading core banking delivery and core insurance and AI product development. Introduced AI-assisted development with a multi-agent coding framework.
 - **QNB Turkiye** (2005–2017), Business Analyst to Senior Product Owner: credit risk rating, pricing and costing, IFRS 9 and corporate loans.
 - MBA (Hult, London, 2018) · MSc Finance (Hult, Boston, 2019) · BSc MIS (Bogazici, 2005) · PMP · PSM I
-- Patent application (multimodal contact-centre AI) · IEEE ELECO 2025 co-author
-- Quantopian Daily Contest (2019): algorithmic trading entry in the daily top 10 of about 390, ranked 8th on 9 and 16 August, with a prize for each day in the top 10
+- **Patents, papers and awards:** patent application (multimodal contact-centre AI) · IEEE ELECO 2025 co-author · Quantopian Daily Contest (2019), algorithmic trading: 8th of about 390 on 9 and 16 August, with a prize for each day in the top 10
 
 ## Weekly log and learnings
 
