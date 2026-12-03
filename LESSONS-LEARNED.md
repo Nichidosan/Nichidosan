@@ -14,6 +14,9 @@ Lessons from the projects on this profile, focused on the coding, collected from
 - **Dec 2026 · QwenCoder Lab.** A changed snap setting needs `sudo snap restart <snap>`; the sideload `set` asks and restarts by itself. Each model is a separate snap with its own ports, so two models can be installed side by side, and memory decides how many run at once.
 - **Dec 2026 · QwenCoder Lab.** On a 36 GB Mac a VM gets about 26 GB: Q4 and Q5 GGUF files of the 30B model fit, Q6_K is too tight and Q8_0 (32.5 GB) does not fit.
 - **Dec 2026 · QwenCoder Lab.** Published tests put the accuracy loss of 8-bit and 4-bit quantisation at about 1% or less ([Kurtic et al.](https://arxiv.org/abs/2411.02355), [Dettmers et al.](https://arxiv.org/abs/2208.07339)), but on other formats than GGUF, so the lab measures its own.
+- **Dec 2026 · QwenCoder Lab.** On a 26 GB VM the CPU engine loaded the model, ran out of memory and restarted in a loop. Capping the context with `sudo qwen3-coder set env.llama-arg-ctx-size=32768` fixed it. `qwen3-coder status` says active before the model is loaded; `curl http://127.0.0.1:8340/v1/models` answers 503 until it is ready.
+- **Dec 2026 · QwenCoder Lab.** A prompt that only names a standard (IBAN, ISO 11649) leaves the model to recall one detail, and it got that detail wrong in 3 of 6 tasks. Writing the rule and one published example into the prompt took the pack from 15/30 to 29/30 with the same model.
+- **Dec 2026 · QwenCoder Lab.** A repair round (feeding back one failing test case) raised short-prompt results from 16/30 to 24/30, and added nothing once the rule was already in the prompt.
 - **Dec 2026 · QwenCoder Lab.** An OpenAI-compatible endpoint lets existing tools (editor plugins, coding agents, the OpenAI Python library) use a local model by changing only the base URL.
 
 ## Coding agents
