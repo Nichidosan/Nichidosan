@@ -17,6 +17,7 @@ Lessons from the projects on this profile, focused on the coding, collected from
 - **Dec 2026 · QwenCoder Lab.** On a 26 GB VM the CPU engine loaded the model, ran out of memory and restarted in a loop. Capping the context with `sudo qwen3-coder set env.llama-arg-ctx-size=32768` fixed it. `qwen3-coder status` says active before the model is loaded; `curl http://127.0.0.1:8340/v1/models` answers 503 until it is ready.
 - **Dec 2026 · QwenCoder Lab.** A prompt that only names a standard (IBAN, ISO 11649) leaves the model to recall one detail, and it got that detail wrong in 3 of 6 tasks. Writing the rule and one published example into the prompt took the pack from 15/30 to 29/30 with the same model.
 - **Dec 2026 · QwenCoder Lab.** A repair round (feeding back one failing test case) raised short-prompt results from 16/30 to 24/30, and added nothing once the rule was already in the prompt.
+- **Dec 2026 · QwenCoder Lab.** In pass@k, an answer that times out or fails to return counts as a failed attempt; leaving it out would raise the score on the hardest tasks.
 - **Dec 2026 · QwenCoder Lab.** An OpenAI-compatible endpoint lets existing tools (editor plugins, coding agents, the OpenAI Python library) use a local model by changing only the base URL.
 
 ## Coding agents
