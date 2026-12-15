@@ -4,7 +4,7 @@ Lessons from the projects on this profile, focused on the coding, collected from
 
 | Project | Lessons in |
 |---|---|
-| [QwenCoder Lab](https://github.com/Nichidosan/qwencoder-on-canonical-inference-snaps) | [Local models](#local-models-and-inference-snaps), [Coding agents](#coding-agents), [Python testing and safety](#python-testing-and-safety), [Banking and payment standards](#banking-and-payment-standards-in-code), [Ubuntu VMs on a Mac](#ubuntu-vms-on-a-mac) |
+| [Local LLM for Coding Testing Lab](https://github.com/Nichidosan/local-llm-for-coding-testing-lab) | [Local models](#local-models-and-inference-snaps), [Coding agents](#coding-agents), [Python testing and safety](#python-testing-and-safety), [Banking and payment standards](#banking-and-payment-standards-in-code), [Ubuntu VMs on a Mac](#ubuntu-vms-on-a-mac) |
 | AtlasVerse (private) | [Coding agents](#coding-agents), [Web and mobile apps](#web-and-mobile-apps), [Browser testing](#browser-testing) |
 | Core Copilot (private) | Design stage: no coding lessons yet |
 
